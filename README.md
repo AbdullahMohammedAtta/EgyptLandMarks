@@ -157,6 +157,20 @@ flutter run
 
 > Configure any required API keys, Firebase settings, and backend services before running the application.
 
+### Running on the bundled sample data
+
+The app ships with sample data in `Assets/sample/sample_data.json` (8 landmarks, their details, cities, tags and reviews), so every screen shows content even with no backend running. This is the default, because the old backend at `landmarks-proejct.onrender.com` is no longer up.
+
+To talk to a live backend instead:
+
+```bash
+flutter run --dart-define=USE_LIVE_BACKEND=true
+```
+
+How it works: `lib/serves/sample_data.dart` loads the bundled JSON, and `lib/serves/dio.dart` uses it when `USE_LIVE_BACKEND` is not set. In live mode the app calls the API normally, and if a request fails or times out (10 s connect, 15 s receive) it falls back to the same sample data so the UI still renders. The API base URL is written out in each request in `lib/serves/dio.dart`, so pointing the app at a new backend means changing those URLs there.
+
+The AI tour guide (chat and photo recognition) needs the live model server, so on sample data it replies with a short notice instead of an answer.
+
 ---
 
 ## 👨‍💻 Author & Contact
