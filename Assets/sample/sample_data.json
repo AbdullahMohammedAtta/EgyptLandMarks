@@ -1,0 +1,566 @@
+{
+  "landmarks": {
+    "page": 1,
+    "totalItems": 8,
+    "pageSize": 8,
+    "totalPages": 1,
+    "data": [
+      {
+        "_id": "5f1c2a1b9d3e4f0012cc0001",
+        "name": "Pyramids of Giza",
+        "price": 200,
+        "views": 15240,
+        "likes_count": 980,
+        "cover_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/All_Gizah_Pyramids.jpg/1280px-All_Gizah_Pyramids.jpg"
+      },
+      {
+        "_id": "5f1c2a1b9d3e4f0012cc0002",
+        "name": "Karnak Temple",
+        "price": 220,
+        "views": 8120,
+        "likes_count": 640,
+        "cover_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Karnak_temple_complex_12.jpg/1280px-Karnak_temple_complex_12.jpg"
+      },
+      {
+        "_id": "5f1c2a1b9d3e4f0012cc0003",
+        "name": "Abu Simbel Temples",
+        "price": 260,
+        "views": 6340,
+        "likes_count": 512,
+        "cover_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Templo_de_Rams%C3%A9s_II%2C_Abu_Simbel%2C_Egipto%2C_2022-04-02%2C_DD_26-28_HDR.jpg/1280px-Templo_de_Rams%C3%A9s_II%2C_Abu_Simbel%2C_Egipto%2C_2022-04-02%2C_DD_26-28_HDR.jpg"
+      },
+      {
+        "_id": "5f1c2a1b9d3e4f0012cc0004",
+        "name": "Egyptian Museum",
+        "price": 450,
+        "views": 12310,
+        "likes_count": 870,
+        "cover_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Facade_of_the_Egyptian_Museum%2C_Tahrir_Square%2C_Cairo%2C_Egypt1.jpg/1280px-Facade_of_the_Egyptian_Museum%2C_Tahrir_Square%2C_Cairo%2C_Egypt1.jpg"
+      },
+      {
+        "_id": "5f1c2a1b9d3e4f0012cc0005",
+        "name": "Muhammad Ali Mosque",
+        "price": 150,
+        "views": 9110,
+        "likes_count": 720,
+        "cover_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Muhammad_Ali_Mosque%2C_Citadel%2C_Cairo%2C_Egypt3.jpg/1280px-Muhammad_Ali_Mosque%2C_Citadel%2C_Cairo%2C_Egypt3.jpg"
+      },
+      {
+        "_id": "5f1c2a1b9d3e4f0012cc0006",
+        "name": "Luxor Temple",
+        "price": 180,
+        "views": 5480,
+        "likes_count": 402,
+        "cover_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Luxor_Temple_R04.jpg/1280px-Luxor_Temple_R04.jpg"
+      },
+      {
+        "_id": "5f1c2a1b9d3e4f0012cc0007",
+        "name": "Philae Temple",
+        "price": 200,
+        "views": 4890,
+        "likes_count": 366,
+        "cover_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Philae_Temple_R05.jpg/1280px-Philae_Temple_R05.jpg"
+      },
+      {
+        "_id": "5f1c2a1b9d3e4f0012cc0008",
+        "name": "Qaitbay Citadel",
+        "price": 100,
+        "views": 4210,
+        "likes_count": 318,
+        "cover_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/%D8%A7%D9%84%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9.jpg/1280px-%D8%A7%D9%84%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9.jpg"
+      }
+    ]
+  },
+  "landmark_details": {
+    "5f1c2a1b9d3e4f0012cc0001": {
+      "_id": "5f1c2a1b9d3e4f0012cc0001",
+      "name": "Pyramids of Giza",
+      "description": "The last surviving wonder of the ancient world and the most recognisable monument in Egypt. The Great Pyramid of Khufu was built from roughly 2.3 million limestone blocks, and the site also holds the pyramids of Khafre and Menkaure, the Sphinx, and several smaller queens' pyramids. Visit early in the morning for cooler air and softer light on the stone.",
+      "era": "Old Kingdom, 4th Dynasty (c. 2560 BC)",
+      "famous_figures": "Khufu, Khafre, Menkaure",
+      "location": {
+        "_id": "5f1c2a1b9d3e4f0012cc0010",
+        "name": "Giza Plateau",
+        "latitude": 29.9792,
+        "longitude": 31.1342,
+        "__v": 0
+      },
+      "city": {
+        "_id": "5f1c2a1b9d3e4f0012aa0002",
+        "name": "Giza"
+      },
+      "tags": [
+        {
+          "_id": "5f1c2a1b9d3e4f0012bb0001",
+          "name": "Pharaonic"
+        },
+        {
+          "_id": "5f1c2a1b9d3e4f0012bb0006",
+          "name": "UNESCO"
+        }
+      ],
+      "images": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/All_Gizah_Pyramids.jpg/1280px-All_Gizah_Pyramids.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/All_Gizah_Pyramids.jpg/1280px-All_Gizah_Pyramids.jpg"
+      ],
+      "price": 200,
+      "opening_hours": "8:00 AM - 5:00 PM (daily)",
+      "likes_count": 980,
+      "cover_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/All_Gizah_Pyramids.jpg/1280px-All_Gizah_Pyramids.jpg",
+      "is_recommended": true,
+      "createdAt": "2024-05-12T09:30:00.000Z",
+      "updatedAt": "2024-06-01T11:00:00.000Z",
+      "__v": 0
+    },
+    "5f1c2a1b9d3e4f0012cc0002": {
+      "_id": "5f1c2a1b9d3e4f0012cc0002",
+      "name": "Karnak Temple",
+      "description": "The largest ancient religious site ever built, developed over more than 1,500 years. Its Hypostyle Hall alone holds 134 columns, the tallest reaching 24 metres, and the sacred lake still sits inside the precinct. Allow at least two hours to walk the precinct properly.",
+      "era": "Middle Kingdom to Ptolemaic period",
+      "famous_figures": "Thutmose III, Hatshepsut, Ramesses II",
+      "location": {
+        "_id": "5f1c2a1b9d3e4f0012cc0010",
+        "name": "Karnak, Luxor",
+        "latitude": 25.7188,
+        "longitude": 32.6573,
+        "__v": 0
+      },
+      "city": {
+        "_id": "5f1c2a1b9d3e4f0012aa0003",
+        "name": "Luxor"
+      },
+      "tags": [
+        {
+          "_id": "5f1c2a1b9d3e4f0012bb0001",
+          "name": "Pharaonic"
+        },
+        {
+          "_id": "5f1c2a1b9d3e4f0012bb0003",
+          "name": "Temple"
+        },
+        {
+          "_id": "5f1c2a1b9d3e4f0012bb0006",
+          "name": "UNESCO"
+        }
+      ],
+      "images": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Karnak_temple_complex_12.jpg/1280px-Karnak_temple_complex_12.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Karnak_temple_complex_12.jpg/1280px-Karnak_temple_complex_12.jpg"
+      ],
+      "price": 220,
+      "opening_hours": "6:00 AM - 5:30 PM (daily)",
+      "likes_count": 640,
+      "cover_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Karnak_temple_complex_12.jpg/1280px-Karnak_temple_complex_12.jpg",
+      "is_recommended": true,
+      "createdAt": "2024-05-12T09:30:00.000Z",
+      "updatedAt": "2024-06-01T11:00:00.000Z",
+      "__v": 0
+    },
+    "5f1c2a1b9d3e4f0012cc0003": {
+      "_id": "5f1c2a1b9d3e4f0012cc0003",
+      "name": "Abu Simbel Temples",
+      "description": "Two rock-cut temples carved into the Nubian cliffs by Ramesses II, with four 20-metre seated colossi guarding the Great Temple. The whole complex was dismantled and rebuilt on higher ground in the 1960s to save it from Lake Nasser. The sun festival on 22 February and 22 October still lights the inner sanctuary.",
+      "era": "New Kingdom, 19th Dynasty (c. 1264 BC)",
+      "famous_figures": "Ramesses II, Nefertari",
+      "location": {
+        "_id": "5f1c2a1b9d3e4f0012cc0010",
+        "name": "Abu Simbel, Aswan",
+        "latitude": 22.3372,
+        "longitude": 31.6258,
+        "__v": 0
+      },
+      "city": {
+        "_id": "5f1c2a1b9d3e4f0012aa0004",
+        "name": "Aswan"
+      },
+      "tags": [
+        {
+          "_id": "5f1c2a1b9d3e4f0012bb0001",
+          "name": "Pharaonic"
+        },
+        {
+          "_id": "5f1c2a1b9d3e4f0012bb0003",
+          "name": "Temple"
+        },
+        {
+          "_id": "5f1c2a1b9d3e4f0012bb0006",
+          "name": "UNESCO"
+        }
+      ],
+      "images": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Templo_de_Rams%C3%A9s_II%2C_Abu_Simbel%2C_Egipto%2C_2022-04-02%2C_DD_26-28_HDR.jpg/1280px-Templo_de_Rams%C3%A9s_II%2C_Abu_Simbel%2C_Egipto%2C_2022-04-02%2C_DD_26-28_HDR.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Templo_de_Rams%C3%A9s_II%2C_Abu_Simbel%2C_Egipto%2C_2022-04-02%2C_DD_26-28_HDR.jpg/1280px-Templo_de_Rams%C3%A9s_II%2C_Abu_Simbel%2C_Egipto%2C_2022-04-02%2C_DD_26-28_HDR.jpg"
+      ],
+      "price": 260,
+      "opening_hours": "5:00 AM - 6:00 PM (daily)",
+      "likes_count": 512,
+      "cover_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Templo_de_Rams%C3%A9s_II%2C_Abu_Simbel%2C_Egipto%2C_2022-04-02%2C_DD_26-28_HDR.jpg/1280px-Templo_de_Rams%C3%A9s_II%2C_Abu_Simbel%2C_Egipto%2C_2022-04-02%2C_DD_26-28_HDR.jpg",
+      "is_recommended": true,
+      "createdAt": "2024-05-12T09:30:00.000Z",
+      "updatedAt": "2024-06-01T11:00:00.000Z",
+      "__v": 0
+    },
+    "5f1c2a1b9d3e4f0012cc0004": {
+      "_id": "5f1c2a1b9d3e4f0012cc0004",
+      "name": "Egyptian Museum",
+      "description": "The pink neoclassical building on Tahrir Square holds the world's largest collection of Pharaonic antiquities, from predynastic pottery to the royal mummies. Many pieces from Tutankhamun's tomb have moved to the new Grand Egyptian Museum, but the old museum still rewards a slow half day.",
+      "era": "Opened 1902",
+      "famous_figures": "Auguste Mariette (founder)",
+      "location": {
+        "_id": "5f1c2a1b9d3e4f0012cc0010",
+        "name": "Tahrir Square, Cairo",
+        "latitude": 30.0478,
+        "longitude": 31.2336,
+        "__v": 0
+      },
+      "city": {
+        "_id": "5f1c2a1b9d3e4f0012aa0001",
+        "name": "Cairo"
+      },
+      "tags": [
+        {
+          "_id": "5f1c2a1b9d3e4f0012bb0004",
+          "name": "Museum"
+        }
+      ],
+      "images": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Facade_of_the_Egyptian_Museum%2C_Tahrir_Square%2C_Cairo%2C_Egypt1.jpg/1280px-Facade_of_the_Egyptian_Museum%2C_Tahrir_Square%2C_Cairo%2C_Egypt1.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Facade_of_the_Egyptian_Museum%2C_Tahrir_Square%2C_Cairo%2C_Egypt1.jpg/1280px-Facade_of_the_Egyptian_Museum%2C_Tahrir_Square%2C_Cairo%2C_Egypt1.jpg"
+      ],
+      "price": 450,
+      "opening_hours": "9:00 AM - 5:00 PM (daily)",
+      "likes_count": 870,
+      "cover_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Facade_of_the_Egyptian_Museum%2C_Tahrir_Square%2C_Cairo%2C_Egypt1.jpg/1280px-Facade_of_the_Egyptian_Museum%2C_Tahrir_Square%2C_Cairo%2C_Egypt1.jpg",
+      "is_recommended": true,
+      "createdAt": "2024-05-12T09:30:00.000Z",
+      "updatedAt": "2024-06-01T11:00:00.000Z",
+      "__v": 0
+    },
+    "5f1c2a1b9d3e4f0012cc0005": {
+      "_id": "5f1c2a1b9d3e4f0012cc0005",
+      "name": "Muhammad Ali Mosque",
+      "description": "The alabaster mosque that crowns the Cairo Citadel, with a dome and twin minarets that define the city skyline. The interior is lit by a ring of chandeliers, and the courtyard terrace gives the best panoramic view over Islamic Cairo. The Citadel walls and the view down to the city are part of the visit.",
+      "era": "Ottoman, 1830-1848",
+      "famous_figures": "Muhammad Ali Pasha",
+      "location": {
+        "_id": "5f1c2a1b9d3e4f0012cc0010",
+        "name": "Cairo Citadel",
+        "latitude": 30.0287,
+        "longitude": 31.2599,
+        "__v": 0
+      },
+      "city": {
+        "_id": "5f1c2a1b9d3e4f0012aa0001",
+        "name": "Cairo"
+      },
+      "tags": [
+        {
+          "_id": "5f1c2a1b9d3e4f0012bb0002",
+          "name": "Islamic"
+        }
+      ],
+      "images": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Muhammad_Ali_Mosque%2C_Citadel%2C_Cairo%2C_Egypt3.jpg/1280px-Muhammad_Ali_Mosque%2C_Citadel%2C_Cairo%2C_Egypt3.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Muhammad_Ali_Mosque%2C_Citadel%2C_Cairo%2C_Egypt3.jpg/1280px-Muhammad_Ali_Mosque%2C_Citadel%2C_Cairo%2C_Egypt3.jpg"
+      ],
+      "price": 150,
+      "opening_hours": "8:00 AM - 5:00 PM (daily)",
+      "likes_count": 720,
+      "cover_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Muhammad_Ali_Mosque%2C_Citadel%2C_Cairo%2C_Egypt3.jpg/1280px-Muhammad_Ali_Mosque%2C_Citadel%2C_Cairo%2C_Egypt3.jpg",
+      "is_recommended": true,
+      "createdAt": "2024-05-12T09:30:00.000Z",
+      "updatedAt": "2024-06-01T11:00:00.000Z",
+      "__v": 0
+    },
+    "5f1c2a1b9d3e4f0012cc0006": {
+      "_id": "5f1c2a1b9d3e4f0012cc0006",
+      "name": "Luxor Temple",
+      "description": "A compact temple in the middle of Luxor city, connected to Karnak by the Avenue of Sphinxes. It is the one major temple open late, and the columns and obelisks look best under floodlight after sunset. The mosque of Abu Haggag sits inside its first courtyard.",
+      "era": "New Kingdom, 18th Dynasty",
+      "famous_figures": "Amenhotep III, Ramesses II",
+      "location": {
+        "_id": "5f1c2a1b9d3e4f0012cc0010",
+        "name": "Luxor city centre",
+        "latitude": 25.6995,
+        "longitude": 32.639,
+        "__v": 0
+      },
+      "city": {
+        "_id": "5f1c2a1b9d3e4f0012aa0003",
+        "name": "Luxor"
+      },
+      "tags": [
+        {
+          "_id": "5f1c2a1b9d3e4f0012bb0001",
+          "name": "Pharaonic"
+        },
+        {
+          "_id": "5f1c2a1b9d3e4f0012bb0003",
+          "name": "Temple"
+        },
+        {
+          "_id": "5f1c2a1b9d3e4f0012bb0006",
+          "name": "UNESCO"
+        }
+      ],
+      "images": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Luxor_Temple_R04.jpg/1280px-Luxor_Temple_R04.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Luxor_Temple_R04.jpg/1280px-Luxor_Temple_R04.jpg"
+      ],
+      "price": 180,
+      "opening_hours": "6:00 AM - 9:00 PM (daily)",
+      "likes_count": 402,
+      "cover_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Luxor_Temple_R04.jpg/1280px-Luxor_Temple_R04.jpg",
+      "is_recommended": true,
+      "createdAt": "2024-05-12T09:30:00.000Z",
+      "updatedAt": "2024-06-01T11:00:00.000Z",
+      "__v": 0
+    },
+    "5f1c2a1b9d3e4f0012cc0007": {
+      "_id": "5f1c2a1b9d3e4f0012cc0007",
+      "name": "Philae Temple",
+      "description": "The temple of Isis on Agilkia Island, reached by a short boat ride across the Nile. It was moved stone by stone in the 1970s when the old island of Philae was flooded. The Kiosk of Trajan by the water and the reliefs in the mammisi are the highlights.",
+      "era": "Ptolemaic and Roman period",
+      "famous_figures": "Cleopatra II, Ptolemy VI",
+      "location": {
+        "_id": "5f1c2a1b9d3e4f0012cc0010",
+        "name": "Agilkia Island, Aswan",
+        "latitude": 24.0242,
+        "longitude": 32.8842,
+        "__v": 0
+      },
+      "city": {
+        "_id": "5f1c2a1b9d3e4f0012aa0004",
+        "name": "Aswan"
+      },
+      "tags": [
+        {
+          "_id": "5f1c2a1b9d3e4f0012bb0001",
+          "name": "Pharaonic"
+        },
+        {
+          "_id": "5f1c2a1b9d3e4f0012bb0003",
+          "name": "Temple"
+        },
+        {
+          "_id": "5f1c2a1b9d3e4f0012bb0006",
+          "name": "UNESCO"
+        }
+      ],
+      "images": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Philae_Temple_R05.jpg/1280px-Philae_Temple_R05.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Philae_Temple_R05.jpg/1280px-Philae_Temple_R05.jpg"
+      ],
+      "price": 200,
+      "opening_hours": "7:00 AM - 5:00 PM (daily)",
+      "likes_count": 366,
+      "cover_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Philae_Temple_R05.jpg/1280px-Philae_Temple_R05.jpg",
+      "is_recommended": false,
+      "createdAt": "2024-05-12T09:30:00.000Z",
+      "updatedAt": "2024-06-01T11:00:00.000Z",
+      "__v": 0
+    },
+    "5f1c2a1b9d3e4f0012cc0008": {
+      "_id": "5f1c2a1b9d3e4f0012cc0008",
+      "name": "Qaitbay Citadel",
+      "description": "A white limestone fortress built on the site of the ancient Pharos lighthouse, using some of its fallen stone. The ramparts look straight out over the Mediterranean, and the small mosque and towers are open to walk through. A short walk from the corniche and the fish market.",
+      "era": "Mamluk, 1477",
+      "famous_figures": "Sultan Qaitbay",
+      "location": {
+        "_id": "5f1c2a1b9d3e4f0012cc0010",
+        "name": "Eastern harbour, Alexandria",
+        "latitude": 31.2139,
+        "longitude": 29.8855,
+        "__v": 0
+      },
+      "city": {
+        "_id": "5f1c2a1b9d3e4f0012aa0005",
+        "name": "Alexandria"
+      },
+      "tags": [
+        {
+          "_id": "5f1c2a1b9d3e4f0012bb0002",
+          "name": "Islamic"
+        },
+        {
+          "_id": "5f1c2a1b9d3e4f0012bb0005",
+          "name": "Fortress"
+        }
+      ],
+      "images": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/%D8%A7%D9%84%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9.jpg/1280px-%D8%A7%D9%84%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/%D8%A7%D9%84%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9.jpg/1280px-%D8%A7%D9%84%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9.jpg"
+      ],
+      "price": 100,
+      "opening_hours": "9:00 AM - 4:30 PM (daily)",
+      "likes_count": 318,
+      "cover_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/%D8%A7%D9%84%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9.jpg/1280px-%D8%A7%D9%84%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9.jpg",
+      "is_recommended": false,
+      "createdAt": "2024-05-12T09:30:00.000Z",
+      "updatedAt": "2024-06-01T11:00:00.000Z",
+      "__v": 0
+    }
+  },
+  "cities": [
+    {
+      "_id": "5f1c2a1b9d3e4f0012aa0001",
+      "name": "Cairo",
+      "createdAt": "2024-05-12T09:30:00.000Z",
+      "updatedAt": "2024-06-01T11:00:00.000Z",
+      "__v": 0
+    },
+    {
+      "_id": "5f1c2a1b9d3e4f0012aa0002",
+      "name": "Giza",
+      "createdAt": "2024-05-12T09:30:00.000Z",
+      "updatedAt": "2024-06-01T11:00:00.000Z",
+      "__v": 0
+    },
+    {
+      "_id": "5f1c2a1b9d3e4f0012aa0003",
+      "name": "Luxor",
+      "createdAt": "2024-05-12T09:30:00.000Z",
+      "updatedAt": "2024-06-01T11:00:00.000Z",
+      "__v": 0
+    },
+    {
+      "_id": "5f1c2a1b9d3e4f0012aa0004",
+      "name": "Aswan",
+      "createdAt": "2024-05-12T09:30:00.000Z",
+      "updatedAt": "2024-06-01T11:00:00.000Z",
+      "__v": 0
+    },
+    {
+      "_id": "5f1c2a1b9d3e4f0012aa0005",
+      "name": "Alexandria",
+      "createdAt": "2024-05-12T09:30:00.000Z",
+      "updatedAt": "2024-06-01T11:00:00.000Z",
+      "__v": 0
+    },
+    {
+      "_id": "5f1c2a1b9d3e4f0012aa0006",
+      "name": "Hurghada",
+      "createdAt": "2024-05-12T09:30:00.000Z",
+      "updatedAt": "2024-06-01T11:00:00.000Z",
+      "__v": 0
+    }
+  ],
+  "tags": [
+    {
+      "_id": "5f1c2a1b9d3e4f0012bb0001",
+      "name": "Pharaonic",
+      "createdAt": "2024-05-12T09:30:00.000Z",
+      "updatedAt": "2024-06-01T11:00:00.000Z",
+      "__v": 0
+    },
+    {
+      "_id": "5f1c2a1b9d3e4f0012bb0002",
+      "name": "Islamic",
+      "createdAt": "2024-05-12T09:30:00.000Z",
+      "updatedAt": "2024-06-01T11:00:00.000Z",
+      "__v": 0
+    },
+    {
+      "_id": "5f1c2a1b9d3e4f0012bb0003",
+      "name": "Temple",
+      "createdAt": "2024-05-12T09:30:00.000Z",
+      "updatedAt": "2024-06-01T11:00:00.000Z",
+      "__v": 0
+    },
+    {
+      "_id": "5f1c2a1b9d3e4f0012bb0004",
+      "name": "Museum",
+      "createdAt": "2024-05-12T09:30:00.000Z",
+      "updatedAt": "2024-06-01T11:00:00.000Z",
+      "__v": 0
+    },
+    {
+      "_id": "5f1c2a1b9d3e4f0012bb0005",
+      "name": "Fortress",
+      "createdAt": "2024-05-12T09:30:00.000Z",
+      "updatedAt": "2024-06-01T11:00:00.000Z",
+      "__v": 0
+    },
+    {
+      "_id": "5f1c2a1b9d3e4f0012bb0006",
+      "name": "UNESCO",
+      "createdAt": "2024-05-12T09:30:00.000Z",
+      "updatedAt": "2024-06-01T11:00:00.000Z",
+      "__v": 0
+    }
+  ],
+  "reviews": [
+    {
+      "_id": "5f1c2a1b9d3e4f0012dd0001",
+      "user": [
+        "5f1c2a1b9d3e4f0012ee0001"
+      ],
+      "landmark": [
+        "5f1c2a1b9d3e4f0012cc0001"
+      ],
+      "stars": 5,
+      "message": "Went at 7 AM and had the plateau almost to ourselves. The walk between the three pyramids is longer than it looks, bring water.",
+      "createdAt": "2024-05-12T09:30:00.000Z",
+      "updatedAt": "2024-06-01T11:00:00.000Z",
+      "__v": 0
+    },
+    {
+      "_id": "5f1c2a1b9d3e4f0012dd0002",
+      "user": [
+        "5f1c2a1b9d3e4f0012ee0002"
+      ],
+      "landmark": [
+        "5f1c2a1b9d3e4f0012cc0001"
+      ],
+      "stars": 4,
+      "message": "Amazing site, but the ticket office queues were slow. Booked through the app and it saved time.",
+      "createdAt": "2024-05-12T09:30:00.000Z",
+      "updatedAt": "2024-06-01T11:00:00.000Z",
+      "__v": 0
+    },
+    {
+      "_id": "5f1c2a1b9d3e4f0012dd0003",
+      "user": [
+        "5f1c2a1b9d3e4f0012ee0003"
+      ],
+      "landmark": [
+        "5f1c2a1b9d3e4f0012cc0002"
+      ],
+      "stars": 5,
+      "message": "Karnak in the early morning light is unreal. Two hours was not enough for the hypostyle hall alone.",
+      "createdAt": "2024-05-12T09:30:00.000Z",
+      "updatedAt": "2024-06-01T11:00:00.000Z",
+      "__v": 0
+    },
+    {
+      "_id": "5f1c2a1b9d3e4f0012dd0004",
+      "user": [
+        "5f1c2a1b9d3e4f0012ee0001"
+      ],
+      "landmark": [
+        "5f1c2a1b9d3e4f0012cc0005"
+      ],
+      "stars": 5,
+      "message": "The view from the terrace over Cairo is the best in the city. Go before sunset.",
+      "createdAt": "2024-05-12T09:30:00.000Z",
+      "updatedAt": "2024-06-01T11:00:00.000Z",
+      "__v": 0
+    }
+  ],
+  "suggested_questions": [
+    "What is the best time to visit the Pyramids of Giza?",
+    "How long should I spend at Karnak Temple?",
+    "Why was Abu Simbel moved?",
+    "Which ticket covers the Egyptian Museum?"
+  ],
+  "classes": [
+    "pyramids_of_giza",
+    "karnak_temple",
+    "abu_simbel",
+    "egyptian_museum",
+    "muhammad_ali_mosque",
+    "luxor_temple",
+    "philae_temple",
+    "qaitbay_citadel"
+  ]
+}
