@@ -4,12 +4,20 @@ import 'package:ankh_advisor/models/fliter_model.dart';
 import 'package:ankh_advisor/models/home_data_model.dart';
 import 'package:ankh_advisor/models/land_marks_model.dart';
 import 'package:ankh_advisor/models/reviews_model.dart';
+import 'package:ankh_advisor/serves/sample_data.dart';
 import 'package:dio/dio.dart';
 
-Dio dio = Dio();
+Dio dio = Dio(BaseOptions(
+  connectTimeout: const Duration(seconds: 10),
+  receiveTimeout: const Duration(seconds: 15),
+));
 
 
 Future<void> getModelUrl() async {
+  if (!useLiveBackend) {
+    modelUrl = '';
+    return;
+  }
   Dio dio = Dio();
   Response response = await dio.get(
     'https://landmarks-proejct.onrender.com/api/v1/llm',
@@ -19,6 +27,9 @@ Future<void> getModelUrl() async {
 }
 
 Future<HomeLandMarksModel> fetchMostRecentData() async {
+  if (!useLiveBackend) {
+    return sampleHomeData();
+  }
   try {
     var response = await dio.get(
         'https://landmarks-proejct.onrender.com/api/v1/landmarks?sort=createdAt');
@@ -26,11 +37,14 @@ Future<HomeLandMarksModel> fetchMostRecentData() async {
     return HomeLandMarksModel.fromJson(response.data);
   } catch (e) {
     print('Request error: $e');
-    rethrow; // You might want to handle the error appropriately in your UI
+    return sampleHomeData();
   }
 }
 
 Future<HomeLandMarksModel> fetchRecommendedData() async {
+  if (!useLiveBackend) {
+    return sampleHomeData();
+  }
   try {
     var response = await dio.get(
         'https://landmarks-proejct.onrender.com/api/v1/landmarks?sort=likes');
@@ -38,11 +52,14 @@ Future<HomeLandMarksModel> fetchRecommendedData() async {
     return HomeLandMarksModel.fromJson(response.data);
   } catch (e) {
     print('Request error: $e');
-    rethrow; // You might want to handle the error appropriately in your UI
+    return sampleHomeData();
   }
 }
 
 Future<LandMarksModel> fetchData({required String endPoint, String? id}) async {
+  if (!useLiveBackend) {
+    return sampleLandMark(id ?? '');
+  }
   try {
     var response = await dio
         .get('https://landmarks-proejct.onrender.com/api/v1/$endPoint/$id');
@@ -50,12 +67,15 @@ Future<LandMarksModel> fetchData({required String endPoint, String? id}) async {
     return LandMarksModel.fromJson(response.data);
   } catch (e) {
     print('Request error: $e');
-    rethrow; // You might want to handle the error appropriately in your UI
+    return sampleLandMark(id ?? '');
   }
 }
 
 
 Future<List<CityModel>> fetchFilter({required String endPoint}) async {
+  if (!useLiveBackend) {
+    return endPoint == 'cities' ? sampleCities() : sampleTags();
+  }
   try {
     Response response = await dio.get('https://landmarks-proejct.onrender.com/api/v1/$endPoint');
     List<dynamic> jsonData = response.data;
@@ -63,11 +83,14 @@ Future<List<CityModel>> fetchFilter({required String endPoint}) async {
     return cities;
   } catch (e) {
     print('Request error: $e');
-    throw Exception('Failed to fetch data: $e');
+    return endPoint == 'cities' ? sampleCities() : sampleTags();
   }
 }
 
 Future<HomeLandMarksModel> getSearch(String search) async {
+  if (!useLiveBackend) {
+    return sampleHomeData(search: search);
+  }
   try {
     var response = await dio.get(
         'https://landmarks-proejct.onrender.com/api/v1/landmarks?search=$search');
@@ -75,11 +98,17 @@ Future<HomeLandMarksModel> getSearch(String search) async {
     return HomeLandMarksModel.fromJson(response.data);
   } catch (e) {
     print('Request error: $e');
-    rethrow; // You might want to handle the error appropriately in your UI
+    return sampleHomeData(search: search);
   }
 }
 
 Future<HomeLandMarksModel> fetchResultFilter({required String endPoint, required String id}) async {
+  if (!useLiveBackend) {
+    return sampleHomeData(
+      cityId: endPoint == 'tags' ? null : id,
+      tagId: endPoint == 'tags' ? id : null,
+    );
+  }
   try {
     var response = await dio.get(
         'https://landmarks-proejct.onrender.com/api/v1/landmarks?$endPoint=$id');
@@ -87,11 +116,17 @@ Future<HomeLandMarksModel> fetchResultFilter({required String endPoint, required
     return HomeLandMarksModel.fromJson(response.data);
   } catch (e) {
     print('Request error: $e');
-    rethrow; // You might want to handle the error appropriately in your UI
+    return sampleHomeData(
+      cityId: endPoint == 'tags' ? null : id,
+      tagId: endPoint == 'tags' ? id : null,
+    );
   }
 }
 
 Future<dynamic> postImage({required File? image}) async {
+  if (!useLiveBackend) {
+    return '';
+  }
   Dio dio = Dio();
 
   if (image == null) {
@@ -129,6 +164,9 @@ Future<dynamic> postImage({required File? image}) async {
 }
 
 Future<dynamic> postInfo({required String className}) async {
+  if (!useLiveBackend) {
+    return sampleChatReply;
+  }
   Dio dio = Dio();
 
 
@@ -148,6 +186,9 @@ Future<dynamic> postInfo({required String className}) async {
 }
 
 Future<dynamic> postTextQ({String? className = '',required String question}) async {
+  if (!useLiveBackend) {
+    return sampleChatReply;
+  }
   Dio dio = Dio();
   // if (className!.isEmpty) {
   //   throw Exception('No file selected');
@@ -213,6 +254,9 @@ Future<dynamic> postReview({required String landMark,required int starsNumber, r
 
 
 Future<List<Review>> fetchReviews({required String id}) async {
+  if (!useLiveBackend) {
+    return sampleReviews(landmarkId: id);
+  }
   try {
     Dio dio = Dio();
     Response response = await dio.get('https://landmarks-proejct.onrender.com/api/v1/reviews/$id');
@@ -221,7 +265,7 @@ Future<List<Review>> fetchReviews({required String id}) async {
     return reviews;
   } catch (e) {
     print('Request error: $e');
-    throw Exception('Failed to fetch data: $e');
+    return sampleReviews(landmarkId: id);
   }
 }
 
@@ -229,6 +273,9 @@ Future<List<Review>> fetchReviews({required String id}) async {
 
 
 Future<List<dynamic>> getAllLikes({required String token}) async {
+  if (!useLiveBackend) {
+    return [];
+  }
   Dio dio = Dio();
 
   Response response = await dio.get(
@@ -246,6 +293,9 @@ Future<List<dynamic>> getAllLikes({required String token}) async {
 
 
 Future<List<dynamic>> getSuggestQuestion() async {
+  if (!useLiveBackend) {
+    return sampleQuestions();
+  }
   Dio dio = Dio();
 
   Response response = await dio.get(
@@ -258,6 +308,9 @@ Future<List<dynamic>> getSuggestQuestion() async {
 
 
 Future<List<String>> getClassesNames() async {
+  if (!useLiveBackend) {
+    return sampleClasses();
+  }
   Dio dio = Dio();
 
   Response response = await dio.get(
@@ -267,7 +320,6 @@ Future<List<String>> getClassesNames() async {
   //print(response.data);
   return response.data;
 }
-
 
 
 
