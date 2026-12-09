@@ -2,18 +2,15 @@ import 'package:flutter/material.dart';
 import 'package:flutter_map/flutter_map.dart';
 import 'package:latlong2/latlong.dart';
 
-
-
 class MapScreen extends StatefulWidget {
-   const MapScreen({super.key, required this.latitude, required this.longitude});
+  const MapScreen({super.key, required this.latitude, required this.longitude});
 
   final double latitude;
   final double longitude;
 
   @override
   _MapScreenState createState() {
-
-    return _MapScreenState(latitude: latitude,longitude: longitude,);
+    return _MapScreenState(latitude: latitude, longitude: longitude);
   }
 }
 
@@ -30,26 +27,27 @@ class _MapScreenState extends State<MapScreen> {
   Widget build(BuildContext context) {
     return FlutterMap(
       options: MapOptions(
-        center: LatLng(latitude, longitude),
-        zoom: 16.0,
-        // onTap: (LatLng latlng) {
+        initialCenter: LatLng(latitude, longitude),
+        initialZoom: 16.0,
+        // onTap: (tapPosition, latlng) {
         //   setState(() {
         //     _selectedLocation = latlng;
         //   });
         // },
       ),
-      layers: [
-        TileLayerOptions(
-            urlTemplate: "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
-            subdomains: ['a', 'b', 'c']
+      children: [
+        TileLayer(
+          urlTemplate: "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+          subdomains: const ['a', 'b', 'c'],
+          userAgentPackageName: 'com.example.ankh_advisor',
         ),
-        MarkerLayerOptions(
+        MarkerLayer(
           markers: [
             Marker(
               width: 80.0,
               height: 80.0,
               point: _selectedLocation,
-              builder: (ctx) => const Icon(Icons.location_pin, color: Colors.red, size: 50.0),
+              child: const Icon(Icons.location_pin, color: Colors.red, size: 50.0),
             ),
           ],
         ),
