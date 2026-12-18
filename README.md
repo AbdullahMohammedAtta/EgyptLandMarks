@@ -22,12 +22,13 @@
 
 ---
 
-
 ## 🌟 Overview
 
 **Egyptian Landmarks App** is a feature-packed mobile application designed to help users discover, explore, and navigate Egypt's rich historical and cultural heritage.
 
 Built with **Flutter**, the application connects to a Python AI backend that uses LangChain with GPT-4o and FAISS vector search for the chatbot, plus a TensorFlow CNN ensemble for image-based landmark recognition.
+
+This repository is the **mobile client**. The API and the AI service it talks to are separate services, kept in the team's graduation project repository: [Egyptian-Landmarks-App-Graduation-Project](https://github.com/abdelrahman-mahmoud-youssef/Egyptian-Landmarks-App-Graduation-Project).
 
 The app aims to make exploring Egypt's historical landmarks more accessible, informative, and engaging.
 
@@ -40,9 +41,63 @@ The app aims to make exploring Egypt's historical landmarks more accessible, inf
 * 🗺️ **Interactive Maps & Navigation:** Explore landmarks geographically and discover nearby attractions.
 * 🔍 **Advanced Search & Smart Filtering:** Find landmarks by category, city, popularity, or user rating.
 * ⭐ **Ratings, Reviews & Community:** Share feedback, rate visited places, and explore user reviews.
+* 🔊 **Read-Aloud Landmark Details:** Listen to a landmark's description instead of reading it.
 * 🎨 **Dynamic Theme Support:** Switch between Light and Dark themes.
 * 📱 **Responsive UI:** A user-friendly Flutter interface designed for different mobile screen sizes.
 * 🏗️ **Clean Architecture:** Organized application layers and state management using Bloc/Cubit.
+
+---
+
+## 🧩 The Full Project
+
+The graduation project is made of four parts. Only the first one lives in this repository.
+
+| Part | What it does | Where |
+| --- | --- | --- |
+| **Flutter app** | The mobile client: browsing, maps, reviews, the chatbot and photo recognition screens. | This repository |
+| **landmarks-api** | NestJS REST API: JWT authentication, landmarks, cities, tags, reviews and likes, stored in MongoDB, with Swagger docs. | [Team repo](https://github.com/abdelrahman-mahmoud-youssef/Egyptian-Landmarks-App-Graduation-Project/tree/main/landmarks-api) |
+| **ml-llm-api** | Python (Flask) AI service: the LangChain chatbot, the TensorFlow recognition models, question suggestions and the landmark class list. | [Team repo](https://github.com/abdelrahman-mahmoud-youssef/Egyptian-Landmarks-App-Graduation-Project/tree/main/ml-llm-api) |
+| **admin-dashboard** | Web dashboard the team uses to manage landmark data. | Team repo (kept there as a submodule) |
+
+---
+
+## 🔗 How It Fits Together
+
+```
+Flutter app (this repository)
+      │  REST over HTTPS, JSON + JWT
+      ▼
+landmarks-api  ·  NestJS  ·  https://landmarks-proejct.onrender.com/api/v1
+      │  GET /llm returns the AI service URL
+      ▼
+ml-llm-api  ·  Flask + LangChain + TensorFlow
+```
+
+1. The app reads landmarks, cities, tags, reviews and likes from the NestJS API.
+2. For anything AI, it first asks the API where the AI service is (`GET /api/v1/llm`), so the model server can be moved without shipping a new build.
+3. A typed question goes to `POST /chat` with the landmark class and the question. An uploaded photo goes to `POST /predict` first, which returns the predicted class name, and the app then calls `POST /chat` for that class to get the description.
+
+The chatbot's chain retrieves from a FAISS index of landmark texts and answers with GPT-4o. The recognition service runs an ensemble of Keras CNN models (DenseNet, Xception, ResNet, InceptionResNet, VGG16 and MobileNet), averages their predictions over the 53 landmark classes, and returns the winning class name.
+
+### Endpoints the app calls
+
+All of them are in `lib/serves/dio.dart`.
+
+| Method | Endpoint | Used for |
+| --- | --- | --- |
+| POST | `/api/v1/auth/register`, `/api/v1/auth/login` | Sign up and sign in; login returns the token |
+| GET | `/api/v1/landmarks?sort=createdAt` | Newest landmarks on the home screen |
+| GET | `/api/v1/landmarks?sort=likes` | Recommended landmarks |
+| GET | `/api/v1/landmarks?search=…`, `?cities=<id>`, `?tags=<id>` | Search and filters |
+| GET | `/api/v1/landmarks/{id}` | Landmark details |
+| GET | `/api/v1/cities`, `/api/v1/tags` | Filter lists |
+| GET | `/api/v1/reviews/{landmarkId}` | Landmark reviews |
+| POST | `/api/v1/reviews` | Posting a review |
+| GET, PATCH | `/api/v1/likes` | Reading and toggling likes, sent with the user's token |
+| GET | `/api/v1/llm` | The AI service base URL |
+| POST | `{aiServiceUrl}/chat` | Chatbot replies (`class_name`, `user_question`) |
+| POST | `{aiServiceUrl}/predict` | Photo recognition (multipart image) |
+| GET | `{aiServiceUrl}/suggest`, `{aiServiceUrl}/classes` | Suggested questions and the landmark class list |
 
 ---
 
@@ -113,6 +168,7 @@ Explore the application's main screens and features below.
 | **RESTful APIs**       | Communication with backend services           |
 | **AI & NLP**           | LangChain, GPT-4o, and FAISS vector search in the Python chatbot backend |
 | **Computer Vision**    | TensorFlow CNN ensemble for landmark recognition |
+| **Backend services**   | NestJS + MongoDB REST API and a Flask AI service, in the team repo |
 | **Maps Integration**   | Landmark locations and navigation             |
 | **Local Storage**      | Saving relevant preferences and local data    |
 
@@ -171,6 +227,25 @@ The AI tour guide (chat and photo recognition) needs the live model server, so o
 
 ---
 
+## 🙋 My Contribution
+
+Inside the team, my part was the mobile app and the bridge between it and the backend:
+
+* **The Flutter app end to end:** onboarding, sign up and sign in, home and discovery, landmark details with read-aloud narration, the interactive map, search and filtering, reviews and likes, the chatbot screen, the photo recognition screen, theming and local caching.
+* **The API layer** in `lib/serves/dio.dart`: the calls to the NestJS API, the token used for reviews and likes, and the runtime lookup of the AI service URL.
+* **The chatbot's structure and the idea behind it:** how a conversation starts, how a recognised landmark feeds the answer, and how suggested questions are presented.
+* **The LangChain and model training work**, done together with the team.
+
+The backend and model code is not in this repository. It lives in the [team repo](https://github.com/abdelrahman-mahmoud-youssef/Egyptian-Landmarks-App-Graduation-Project).
+
+---
+
+## 👥 Team & Credits
+
+This app is one part of a team graduation project. The API, the AI service and the admin dashboard were built by the team and live in [Egyptian-Landmarks-App-Graduation-Project](https://github.com/abdelrahman-mahmoud-youssef/Egyptian-Landmarks-App-Graduation-Project), maintained by Abdelrahman Mahmoud Youssef. Credit for the landmark dataset, the recognition models and the AI service goes to the team.
+
+---
+
 ## 👨‍💻 Author & Contact
 
 **Abdullah Mohamed Atta**
@@ -179,7 +254,6 @@ The AI tour guide (chat and photo recognition) needs the live model server, so o
 * 💻 GitHub: [AbdullahMohammedAtta](https://github.com/AbdullahMohammedAtta)
 
 ---
-
 
 <p align="center">
   <strong>🇪🇬 Built with Flutter to showcase the beauty and history of Egypt.</strong>
