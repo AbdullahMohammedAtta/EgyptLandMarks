@@ -2,7 +2,6 @@
 
 [![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge\&logo=flutter\&logoColor=white)](https://flutter.dev/)
 [![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge\&logo=dart\&logoColor=white)](https://dart.dev/)
-[![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge\&logo=firebase\&logoColor=black)](https://firebase.google.com/)
 [![REST API](https://img.shields.io/badge/REST_API-005571?style=for-the-badge\&logo=fastapi\&logoColor=white)](#)
 
 > **Graduation Project | Grade: A+ 🏆**
@@ -28,7 +27,7 @@
 
 **Egyptian Landmarks App** is a feature-packed mobile application designed to help users discover, explore, and navigate Egypt's rich historical and cultural heritage.
 
-Built with **Flutter**, the application combines a modern user interface with AI-powered capabilities, including an interactive chatbot trained on custom Egyptian tourism data and image-based landmark recognition.
+Built with **Flutter**, the application connects to a Python AI backend that uses LangChain with GPT-4o and FAISS vector search for the chatbot, plus a TensorFlow CNN ensemble for image-based landmark recognition.
 
 The app aims to make exploring Egypt's historical landmarks more accessible, informative, and engaging.
 
@@ -36,8 +35,8 @@ The app aims to make exploring Egypt's historical landmarks more accessible, inf
 
 ## ✨ Key Features
 
-* 🤖 **AI-Powered Tour Guide & Chatbot:** An interactive chatbot trained on custom Egyptian tourism data to provide recommendations and historical information.
-* 📷 **Image-Based Landmark Identification:** Identify monuments and landmarks using images captured or uploaded by users.
+* 🤖 **AI-Powered Tour Guide & Chatbot:** A Python backend uses LangChain, GPT-4o, and FAISS vector search to provide recommendations and historical information.
+* 📷 **Image-Based Landmark Identification:** A TensorFlow CNN ensemble identifies monuments and landmarks from images captured or uploaded by users.
 * 🗺️ **Interactive Maps & Navigation:** Explore landmarks geographically and discover nearby attractions.
 * 🔍 **Advanced Search & Smart Filtering:** Find landmarks by category, city, popularity, or user rating.
 * ⭐ **Ratings, Reviews & Community:** Share feedback, rate visited places, and explore user reviews.
@@ -112,9 +111,8 @@ Explore the application's main screens and features below.
 | **Dart**               | Main programming language                     |
 | **Bloc / Cubit**       | State management                              |
 | **RESTful APIs**       | Communication with backend services           |
-| **Firebase**           | Cloud services and application data           |
-| **AI & NLP**           | Tourism chatbot and intelligent assistance    |
-| **Computer Vision**    | Image-based landmark recognition              |
+| **AI & NLP**           | LangChain, GPT-4o, and FAISS vector search in the Python chatbot backend |
+| **Computer Vision**    | TensorFlow CNN ensemble for landmark recognition |
 | **Maps Integration**   | Landmark locations and navigation             |
 | **Local Storage**      | Saving relevant preferences and local data    |
 
@@ -155,7 +153,7 @@ flutter pub get
 flutter run
 ```
 
-> Configure any required API keys, Firebase settings, and backend services before running the application.
+> Configure the required backend services before running the application.
 
 ### Running on the bundled sample data
 
